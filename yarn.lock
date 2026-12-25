@@ -3042,12 +3042,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"flow-bin@npm:^0.351.0":
-  version: 0.351.0
-  resolution: "flow-bin@npm:0.351.0"
+"flow-bin@npm:^0.353.0":
+  version: 0.353.0
+  resolution: "flow-bin@npm:0.353.0"
   bin:
     flow: cli.js
-  checksum: 10c0/9cfa3650f14c68b577fedd3e9c01d8589c53ed81979ec162b91135b6fcf5c34c4e03b3351295285adaa1719310c4684af52b8b827ce56ae49930a091abd5fd3c
+  checksum: 10c0/67d2eb68cb3542a00f8f2a023ff61ff82e167cdfbfbd39905bee5d648b5b1f2c139c019b9d557d7298b2984f66a5c94acbe4aff308c2642fa0e86ed3b8b19efd
   languageName: node
   linkType: hard
 
@@ -5452,7 +5452,7 @@ __metadata:
     eslint: "npm:^10.0.0"
     eslint-config-prettier: "npm:^10.0.1"
     eslint-plugin-prettier: "npm:^5.2.1"
-    flow-bin: "npm:^0.351.0"
+    flow-bin: "npm:^0.353.0"
     husky: "npm:^9.1.4"
     is-ci: "npm:^4.1.0"
     jest: "npm:^30.0.0"
