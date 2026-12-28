@@ -9,7 +9,7 @@
     "npm:eslint-config-prettier@^10.0.1": "10.0.1_eslint@10.0.0",
     "npm:eslint-plugin-prettier@^5.2.1": "5.2.3_eslint@10.0.0_eslint-config-prettier@10.0.1_prettier@3.3.3",
     "npm:eslint@10": "10.0.0",
-    "npm:flow-bin@0.351": "0.351.0",
+    "npm:flow-bin@0.353": "0.353.0",
     "npm:is-ci@^4.1.0": "4.1.0",
     "npm:jest@30": "30.0.0",
     "npm:json@11": "11.0.0",
@@ -1460,8 +1460,8 @@
     "flatted@3.3.2": {
       "integrity": "sha512-AiwGJM8YcNOaobumgtng+6NHuOqC3A7MixFeDafM3X9cIUM+xUXoS5Vfgf+OihAYe20fxqNM9yPBXJzRtZ/4eA=="
     },
-    "flow-bin@0.351.0": {
-      "integrity": "sha512-asLDbnoGe//xrvjJmpQm9IvCyLSVivbfIjPrjxn0vRsOZKB4CAbfQ4BIeoEiEUn/6+1tFZQWin71S43bynV94A==",
+    "flow-bin@0.353.0": {
+      "integrity": "sha512-TvXUY+zsM4pn2HC3TpSRhYI8lMVKxS0sVKXbr7QNT+zfTreKFCUsCGUzTyaNcKzKRad4UdoMi98CKGggBbhR1w==",
       "bin": true
     },
     "foreground-child@3.3.1": {
@@ -2748,7 +2748,7 @@
         "npm:eslint-config-prettier@^10.0.1",
         "npm:eslint-plugin-prettier@^5.2.1",
         "npm:eslint@10",
-        "npm:flow-bin@0.351",
+        "npm:flow-bin@0.353",
         "npm:is-ci@^4.1.0",
         "npm:jest@30",
         "npm:json@11",
